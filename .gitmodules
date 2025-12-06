@@ -1,0 +1,3 @@
+[submodule "extern/nanoprintf"]
+	path = extern/nanoprintf
+	url = https://github.com/charlesnicholson/nanoprintf.git
